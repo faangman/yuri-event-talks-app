@@ -1,0 +1,51 @@
+[
+  {
+    "time": "10:00 AM - 11:00 AM",
+    "title": "The Future of Artificial Intelligence",
+    "speakers": ["Dr. Evelyn Reed"],
+    "categories": ["AI", "Machine Learning"],
+    "description": "A deep dive into the latest advancements in AI and what to expect in the coming years."
+  },
+  {
+    "time": "11:10 AM - 12:10 PM",
+    "title": "Quantum Computing: A New Paradigm",
+    "speakers": ["Prof. Maxwell Chen"],
+    "categories": ["Quantum Computing", "Physics"],
+    "description": "Understanding the principles of quantum computing and its potential to solve complex problems."
+  },
+  {
+    "time": "12:20 PM - 1:20 PM",
+    "title": "Building Scalable Web Applications",
+    "speakers": ["Jane Doe", "John Smith"],
+    "categories": ["Web Development", "Scalability"],
+    "description": "Best practices for designing and implementing web applications that can handle millions of users."
+  },
+  {
+    "time": "1:20 PM - 2:20 PM",
+    "title": "Lunch Break",
+    "speakers": [],
+    "categories": ["Break"],
+    "description": "Enjoy a delicious lunch and network with fellow attendees."
+  },
+  {
+    "time": "2:30 PM - 3:30 PM",
+    "title": "Cybersecurity in the Modern Age",
+    "speakers": ["Alex Johnson"],
+    "categories": ["Cybersecurity"],
+    "description": "An overview of the current cybersecurity landscape and how to protect your digital assets."
+  },
+  {
+    "time": "3:40 PM - 4:40 PM",
+    "title": "The Rise of Serverless Architectures",
+    "speakers": ["Maria Garcia"],
+    "categories": ["Serverless", "Cloud Computing"],
+    "description": "Exploring the benefits and challenges of serverless computing and how to get started."
+  },
+  {
+    "time": "4:50 PM - 5:50 PM",
+    "title": "Ethical Considerations in Tech",
+    "speakers": ["Dr. Ben Carter", "Dr. Olivia White"],
+    "categories": ["Ethics", "AI"],
+    "description": "A panel discussion on the ethical implications of emerging technologies and our responsibility as developers."
+  }
+]
